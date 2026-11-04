@@ -2,7 +2,7 @@
 
 English | [中文](archive-manifest.zh.md)
 
-Date: 2026-07-23　|　Design basis: `docs/superpowers/specs/2026-07-23-repo-github-vs-archive-design.md`
+Date: 2026-07-23
 
 ## Conclusion
 

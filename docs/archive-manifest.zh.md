@@ -2,7 +2,7 @@
 
 [English](archive-manifest.md) | 中文
 
-日期:2026-07-23　|　设计依据:`docs/superpowers/specs/2026-07-23-repo-github-vs-archive-design.md`
+日期:2026-07-23
 
 ## 结论
 

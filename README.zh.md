@@ -288,5 +288,3 @@ python -m pytest tests/
 - **stage2 细扫 EOS 报告**：`docs/stage2-summary-report.zh.md`
 - **交付版说明**：`results/README-elastic-mechanical-properties.zh.md`
 - **归档 / 清理 manifest**：`docs/archive-manifest.zh.md` —— raw DFT 目录逐条删除命令 + 再生方式
-- 设计文档：`docs/superpowers/specs/2026-07-20-highthroughput-emto-rhea-design.md`、`docs/superpowers/specs/2026-07-23-repo-github-vs-archive-design.md`
-- 实施计划：`docs/superpowers/plans/2026-07-20-highthroughput-emto-rhea.md`

@@ -319,9 +319,6 @@ python -m pytest tests/
 - **Deliverable documentation**: `results/README-elastic-mechanical-properties.md`
 - **Archive / cleanup manifest**: `docs/archive-manifest.md` — per-directory deletion commands
   for the raw DFT output, plus how to regenerate it
-- Design documents: `docs/superpowers/specs/2026-07-20-highthroughput-emto-rhea-design.md`,
-  `docs/superpowers/specs/2026-07-23-repo-github-vs-archive-design.md`
-- Implementation plan: `docs/superpowers/plans/2026-07-20-highthroughput-emto-rhea.md`
 
 ## License
 

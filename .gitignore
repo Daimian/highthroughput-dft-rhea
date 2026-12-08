@@ -50,3 +50,6 @@ jobs/worklists/
 *.swp
 *.swo
 *.temp
+
+# macOS Finder metadata
+.DS_Store
